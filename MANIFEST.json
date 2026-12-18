@@ -1,0 +1,184 @@
+[
+ {
+  "num": 1,
+  "file": "s02e01.mp4",
+  "size": 30435970,
+  "seconds": 1277.0,
+  "sha256": "9f8054517bb6f53d9718d4b105c7d11c05247be7a7e448ea5a1aa02b20eefd79"
+ },
+ {
+  "num": 2,
+  "file": "s02e02.mp4",
+  "size": 30283785,
+  "seconds": 1276.9,
+  "sha256": "b4fec76e790bbc746d24b44b5913dc498b1e0a010e7cde6a178a476d66004f0d"
+ },
+ {
+  "num": 3,
+  "file": "s02e03.mp4",
+  "size": 30326986,
+  "seconds": 1276.9,
+  "sha256": "a9c9bdc9afe0a7f48a52b2459707f904b740870cad6c1f1043ca75b2d6b019c9"
+ },
+ {
+  "num": 4,
+  "file": "s02e04.mp4",
+  "size": 30330729,
+  "seconds": 1277.0,
+  "sha256": "3d8377faa567bde5207093f5ad432f7acbaf4bc0d684736e266db1395bfa524b"
+ },
+ {
+  "num": 5,
+  "file": "s02e05.mp4",
+  "size": 30397765,
+  "seconds": 1276.5,
+  "sha256": "4fd0090697caaaa644ec1a32851ee09db10abdc39808c443f0e79587faff2ece"
+ },
+ {
+  "num": 6,
+  "file": "s02e06.mp4",
+  "size": 30317760,
+  "seconds": 1276.4,
+  "sha256": "e6cb75e88e8ceff6257725b9924f93e1354b1f019fecc4efb3af0318a6e7c4b1"
+ },
+ {
+  "num": 7,
+  "file": "s02e07.mp4",
+  "size": 30043252,
+  "seconds": 1276.6,
+  "sha256": "0af72ac12314bf2ce37f656a3ccc194b2242a1dd0dcea148e69a7de97325c544"
+ },
+ {
+  "num": 8,
+  "file": "s02e08.mp4",
+  "size": 30071396,
+  "seconds": 1276.6,
+  "sha256": "a9a5338cfeb6d2b05845838383341cc43b7dcef21ddbf04913a582d79926e04d"
+ },
+ {
+  "num": 9,
+  "file": "s02e09.mp4",
+  "size": 30385392,
+  "seconds": 1276.4,
+  "sha256": "687d30c4dde484c5622140451c4c57d5d51a1dabeb20f2413d508ad4202feb21"
+ },
+ {
+  "num": 10,
+  "file": "s02e10.mp4",
+  "size": 30137637,
+  "seconds": 1276.4,
+  "sha256": "e2a8ac174d31b6005936672f45a9a478b92ac1d107078dee97a88e95dc557c32"
+ },
+ {
+  "num": 11,
+  "file": "s02e11.mp4",
+  "size": 30124164,
+  "seconds": 1276.5,
+  "sha256": "ad1ba5b69627a0c8c212851ca3f1e7aa7c82cb952ed6bfb15d7ec8949542353c"
+ },
+ {
+  "num": 12,
+  "file": "s02e12.mp4",
+  "size": 30026360,
+  "seconds": 1276.4,
+  "sha256": "bfa62887502de589b40ea7a3a658c232248f888f56fe947a9f08e80978fe65b2"
+ },
+ {
+  "num": 13,
+  "file": "s02e13.mp4",
+  "size": 30348576,
+  "seconds": 1276.9,
+  "sha256": "a9666257b37343e0cc655fefac96f2f3284ac98d51ca99ce59e06b497f8958dc"
+ },
+ {
+  "num": 14,
+  "file": "s02e14.mp4",
+  "size": 30120673,
+  "seconds": 1276.7,
+  "sha256": "da813905250325c1c5f72c2c37eff67cd217520b5ab2f4a3132bc6290e2a4d08"
+ },
+ {
+  "num": 15,
+  "file": "s02e15.mp4",
+  "size": 30118641,
+  "seconds": 1276.7,
+  "sha256": "576c34277625158f091bd28f8642f8917803358cbfaa87e973d3532f3ee94050"
+ },
+ {
+  "num": 16,
+  "file": "s02e16.mp4",
+  "size": 30100753,
+  "seconds": 1276.6,
+  "sha256": "7177b8ff1a189b3e9d8c36eb1d3b58ea72dd8c6591f8dbfe3dfd6401a2097c0f"
+ },
+ {
+  "num": 17,
+  "file": "s02e17.mp4",
+  "size": 30398662,
+  "seconds": 1276.5,
+  "sha256": "b3ef8e0dd6ff53b09b2b500b468c068b08f3dc9ee5b1b109e059e1545661d778"
+ },
+ {
+  "num": 18,
+  "file": "s02e18.mp4",
+  "size": 30203744,
+  "seconds": 1276.6,
+  "sha256": "27a5b348faf7a67354250c14f7217df1cac43b674b5a7477b1fd68b608173acd"
+ },
+ {
+  "num": 19,
+  "file": "s02e19.mp4",
+  "size": 30397848,
+  "seconds": 1276.6,
+  "sha256": "5903fa5f65e7c4ec69a434ebbb84e20abb2ad85c183a405b0c1249336fbbb08a"
+ },
+ {
+  "num": 20,
+  "file": "s02e20.mp4",
+  "size": 30182781,
+  "seconds": 1276.7,
+  "sha256": "f82cf2df7b56df7b51b854409cae67ff8a48f9cf3c7549b77361df92c692a75b"
+ },
+ {
+  "num": 21,
+  "file": "s02e21.mp4",
+  "size": 30270597,
+  "seconds": 1276.6,
+  "sha256": "650656ad67a2e241250bc132dd0d6da9fced8597d629efb6a0ccf70d1fbc797a"
+ },
+ {
+  "num": 22,
+  "file": "s02e22.mp4",
+  "size": 30324210,
+  "seconds": 1277.0,
+  "sha256": "6a365cfa6c7b01b4a30b6148f77362f6cffc265226eeafa54aaa655aae10d0a4"
+ },
+ {
+  "num": 23,
+  "file": "s02e23.mp4",
+  "size": 30453680,
+  "seconds": 1276.8,
+  "sha256": "ceb5004b958d6ede302166aba5daae5d006c63f0fe6cdbe642e22c75b11fab59"
+ },
+ {
+  "num": 24,
+  "file": "s02e24.mp4",
+  "size": 30279854,
+  "seconds": 1276.7,
+  "sha256": "c0750ccbae3f460f48336e55062f6acc4818b13ed57a188a442879021805e271"
+ },
+ {
+  "num": 25,
+  "file": "s02e25.mp4",
+  "size": 30259731,
+  "seconds": 1276.6,
+  "sha256": "03622d54a1543f684ee7d4d208e87d9a54a83ce76bae90c538ad84c318bf76c9"
+ },
+ {
+  "num": 26,
+  "file": "s02e26.mp4",
+  "size": 30124929,
+  "seconds": 1276.7,
+  "sha256": "2ffec80519e35015f458595a6c84c526d87af3d7b5ce21ba0e8a1d26ea53cc5b"
+ }
+]
